@@ -1,0 +1,3 @@
+pip install typing_extensions --upgrade
+conda activate drsa_env
+PYTHONPATH=$(pwd) jupyter notebook
